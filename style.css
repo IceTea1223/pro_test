@@ -207,6 +207,7 @@ html {
   border-radius: 16px 16px 0px 0px;
 }
 
+
 .container > .portfolio > .list-card > .card:hover {
   border: none;
   transform: translateY(-10px);
